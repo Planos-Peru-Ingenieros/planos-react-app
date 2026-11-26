@@ -106,7 +106,8 @@ export default function CrearCotizacion() {
             break
           case 'VIS-PRE':
             detallesValue =
-              'Se elaborará planos y documentos para el inicio de la prescripción adquisitiva de dominio mediante la Elaboración del Expediente visación de planos para el Municipio, según normativa vigente.'
+              cotizacionActual?.descripcion ||
+              'Se elaborará planos y documentos para inicio de la prescripción adquisitiva de dominio mediante la Elaboración del Expediente visación de planos para el Municipio, según normativa vigente.'
             break
           default:
             detallesValue = 'Se elaborará planos y documentos para , según normativa vigente.'
